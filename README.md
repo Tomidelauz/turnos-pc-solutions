@@ -27,3 +27,7 @@ Completá `.env.local` con los datos de tu proyecto. Si lo publicás, revisá la
 ## Con qué está hecho
 
 React, Vite, Tailwind CSS, GSAP y Firebase.
+
+---
+
+Hecho por **[Tomás de la Uz](https://tomasdelauz.vercel.app)**. Más proyectos en [mi perfil](https://github.com/Tomidelauz).
